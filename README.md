@@ -28,7 +28,7 @@
 - **gpu:** NVIDIA RTX 3050 6GB
 - **ram:** 16 GB
 - **os:** Arch Linux (`linux-zen`)
-- **wm:** Hyprland + Quickshell (`[end-4/dots-hyprland](https://github.com/end-4/dots-hyprland)`)
+- **wm:** Hyprland + Quickshell ([end-4/dots-hyprland](https://github.com/end-4/dots-hyprland))
 - **shell:** fish · kitty
 - **browser:** Zen (Flatpak)
 
